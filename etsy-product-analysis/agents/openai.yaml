@@ -1,0 +1,8 @@
+interface:
+  display_name: "Etsy Product Analysis"
+  short_description: "Create and validate the Etsy product baseline"
+  brand_color: "#7A5C3E"
+  default_prompt: "Use $etsy-product-analysis to establish the real product facts, sales mode, product-family extension, visual lock, status, and validated PD-01-v2 artifacts."
+
+policy:
+  allow_implicit_invocation: true

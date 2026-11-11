@@ -1,0 +1,8 @@
+interface:
+  display_name: "Etsy Stage-02 Designer"
+  short_description: "Produce and validate Etsy stage-02 design assets"
+  brand_color: "#B66A3C"
+  default_prompt: "Use $etsy-pattern-designer to produce the approved stage-02 assets, record exact accepted counts, satisfy product-family gates, and pass PD-03-v2."
+
+policy:
+  allow_implicit_invocation: true

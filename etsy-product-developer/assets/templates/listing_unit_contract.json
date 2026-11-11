@@ -1,0 +1,36 @@
+{
+  "contract_version": "2026-08-03-v2",
+  "artifact": "listing-unit-contract",
+  "sales_mode": "PENDING",
+  "product_family_extension": "NONE",
+  "sku": "",
+  "sku_reservation_id": "",
+  "listing_readiness": "BLOCKED",
+  "blocking_fields": ["合同尚未初始化"],
+  "legacy_directory": false,
+  "video": {
+    "status": "PENDING",
+    "reason": ""
+  },
+  "artifacts": {
+    "theme-analysis": {"path": "", "stage_contract": "PD-02-v2", "status": "PENDING", "sha256": ""},
+    "design-manifest": {"path": "", "stage_contract": "PD-03-v2", "status": "PENDING", "sha256": ""},
+    "image-manifest": {"path": "", "stage_contract": "PD-04-v2", "status": "PENDING", "sha256": ""},
+    "listing-copy": {"path": "", "stage_contract": "PD-05-v2", "status": "PENDING", "sha256": ""},
+    "video-prompt": {"path": "", "stage_contract": "PD-06-v2", "status": "PENDING", "sha256": ""},
+    "listing-manifest": {"path": "", "stage_contract": "PD-07-v2", "status": "PENDING", "sha256": ""},
+    "manual-handoff": {"path": "", "stage_contract": "PD-07-v2", "status": "PENDING", "sha256": ""}
+  },
+  "asset_counts": {
+    "design_expected": 0,
+    "design_accepted": 0,
+    "images_expected": 0,
+    "images_accepted": 0
+  },
+  "assets": {
+    "design": [],
+    "images": []
+  },
+  "production_sources": [],
+  "extensions": {}
+}

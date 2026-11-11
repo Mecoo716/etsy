@@ -1,0 +1,8 @@
+interface:
+  display_name: "Etsy Listing Image Maker"
+  short_description: "Create and validate product-specific Etsy image sets"
+  brand_color: "#4E7C74"
+  default_prompt: "Use $etsy-listing-image-maker to build this product's approved image plan one image at a time and pass the PD-04-v2 asset and pixel checks."
+
+policy:
+  allow_implicit_invocation: true

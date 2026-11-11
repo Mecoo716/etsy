@@ -1,0 +1,15 @@
+{
+  "registry_version": "2026-08-03-v2",
+  "extensions": {
+    "ACRYLIC-15MM-v2": {
+      "skill": "etsy-acrylic-keepsake-developer",
+      "script": "scripts/validate_acrylic_extension.py",
+      "stages": ["design", "images", "copy", "video", "handoff"]
+    },
+    "USMJ-v2": {
+      "skill": "etsy-american-mahjong-developer",
+      "script": "scripts/audit_mahjong_project.py",
+      "stages": ["theme", "design", "images", "handoff"]
+    }
+  }
+}

@@ -1,0 +1,8 @@
+interface:
+  display_name: "Etsy Listing Handoff"
+  short_description: "Validate the full Etsy chain and create handoff records"
+  brand_color: "#8B5A2B"
+  default_prompt: "Use $etsy-listing-handoff to validate all applicable stages, create PD-07-v2 manual handoff records, and synchronize SKU and source-path traceability."
+
+policy:
+  allow_implicit_invocation: true

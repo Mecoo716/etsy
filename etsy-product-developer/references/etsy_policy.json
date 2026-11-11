@@ -1,0 +1,14 @@
+{
+  "policy_version": "2026-08-03",
+  "last_verified": "2026-08-03",
+  "source": "https://help.etsy.com/hc/en-us/articles/115015628707-How-to-Create-a-Listing?segment=selling",
+  "physical_listing": {
+    "max_photos": 20,
+    "max_videos": 2,
+    "video_seconds_min": 5,
+    "video_seconds_max": 15,
+    "max_tags": 13,
+    "max_tag_characters": 20,
+    "max_title_characters": 140
+  }
+}

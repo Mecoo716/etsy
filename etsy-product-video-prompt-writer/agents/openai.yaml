@@ -1,0 +1,4 @@
+interface:
+  display_name: "Etsy Product Video Prompt Writer"
+  short_description: "Create validated 15-second Etsy video prompts"
+  default_prompt: "Use $etsy-product-video-prompt-writer to create the validated PD-06-v2 15-second prompt from this listing unit's completed images and copy."

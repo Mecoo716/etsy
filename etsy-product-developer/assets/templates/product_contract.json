@@ -1,0 +1,38 @@
+{
+  "contract_version": "2026-08-03-v2",
+  "artifact": "product-contract",
+  "sales_mode": "PENDING",
+  "product_family_extension": "NONE",
+  "current_listing_unit": "",
+  "sku": {
+    "prefix": "",
+    "width": 0,
+    "starting_number": 0
+  },
+  "artifacts": {
+    "product-analysis": {
+      "path": "01_产品分析报告.md",
+      "stage_contract": "PD-01-v2",
+      "status": "PENDING",
+      "sha256": ""
+    },
+    "visual-lock": {
+      "path": "01B_产品视觉锁定规范.md",
+      "stage_contract": "PD-01-v2",
+      "status": "PENDING",
+      "sha256": ""
+    },
+    "project-status": {
+      "path": "项目状态.md",
+      "stage_contract": "PD-WORKFLOW-v2",
+      "status": "PENDING",
+      "sha256": ""
+    },
+    "production-index": {
+      "path": "上架生产索引.md",
+      "stage_contract": "PD-WORKFLOW-v2",
+      "status": "PENDING",
+      "sha256": ""
+    }
+  }
+}

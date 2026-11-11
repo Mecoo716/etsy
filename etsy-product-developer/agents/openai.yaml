@@ -1,0 +1,8 @@
+interface:
+  display_name: "Etsy Product Developer"
+  short_description: "Coordinate validated Etsy product development stages"
+  brand_color: "#8B5A2B"
+  default_prompt: "Use $etsy-product-developer to enforce the 2026-08-03-v2 product contract, validate PD-01-v2 through PD-07-v2, and execute only the next valid stage."
+
+policy:
+  allow_implicit_invocation: true

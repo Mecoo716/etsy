@@ -1,0 +1,8 @@
+interface:
+  display_name: "Etsy Theme Analysis"
+  short_description: "Create a validated Etsy theme design strategy"
+  brand_color: "#6D6A3D"
+  default_prompt: "Use $etsy-theme-analysis to analyze this confirmed SKU theme and produce a validated PD-02-v2 strategy before stage-02 design."
+
+policy:
+  allow_implicit_invocation: true

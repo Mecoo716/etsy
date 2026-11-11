@@ -1,0 +1,4 @@
+interface:
+  display_name: "Etsy Listing 文案写作"
+  short_description: "生成并校验 v5 中英 Etsy 文案、变体与完整上架字段"
+  default_prompt: "Use $etsy-listing-copywriter to create or revise a v5 bilingual Etsy listing contract with structured variations, Custom options, and complete handoff fields."
